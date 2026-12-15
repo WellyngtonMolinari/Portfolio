@@ -4,4 +4,4 @@ Este repositório foi substituído pelo portfólio consolidado em **Web-Developm
 
 Acesse: https://wellyngtonmolinari.github.io/Web-Development/
 
-O GitHub Pages deste repositório redireciona visitantes para o endereço atualizado. O conteúdo histórico permanece aqui até que o repositório possa ser arquivado.
+A página inicial deste endereço redireciona os visitantes para o portfólio atualizado. Os arquivos do site antigo foram removidos após a consolidação; este repositório permanece apenas como ponte de redirecionamento até que possa ser arquivado.
